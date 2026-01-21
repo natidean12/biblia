@@ -1,0 +1,20 @@
+{
+  "name": "Bíblia da Mamãe ❤️",
+  "short_name": "Bíblia",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#fff5f8",
+  "theme_color": "#d16ba5",
+  "icons": [
+    {
+      "src": "capa.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "capa.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
